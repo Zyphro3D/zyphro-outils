@@ -1,6 +1,6 @@
 {
   "name": "zyphro-outils",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Panneau qui liste skills, agents et outils MCP ; un clic insère l'appel dans la saisie",
   "types": "./types/index.d.ts",
   "license": "PolyForm-Noncommercial-1.0.0",
