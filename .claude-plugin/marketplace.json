@@ -1,0 +1,5 @@
+{
+  "name": "zyphro",
+  "owner": { "name": "Florian", "url": "https://zyphro.fr" },
+  "plugins": [{ "name": "zyphro-outils", "source": "./" }]
+}
